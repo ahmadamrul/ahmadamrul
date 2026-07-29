@@ -19,30 +19,22 @@
 ---
 
 <div align="center">
-
-<table>
-  <tr>
-    <td width="240" align="center" valign="middle">
-      <img
-        src="https://raw.githubusercontent.com/ahmadamrul/ahmadamrul/main/assets/character.png"
-        width="210"
-        alt="Profile Character"
-      />
-    </td>
-
-    <td width="520" valign="middle">
-      <h2>About Me</h2>
-
-      <p>✦ Software developer based in Indonesia</p>
-      <p>✦ Mainly focused on game development</p>
-      <p>✦ Interested in web, Android, AI, and local LLM development</p>
-      <p>✦ I enjoy experimenting with new tools and technologies</p>
-      <p>✦ I build projects based on curiosity, ideas, and personal goals</p>
-      <p>✦ Games, games, games</p>
-    </td>
-  </tr>
+<table align="center">
+<tr>
+<td width="240" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/ahmadamrul/ahmadamrul/main/assets/character.png" width="210" alt="Profile Character">
+</td>
+<td width="520" valign="middle">
+<h2>About Me</h2>
+<p>✦ Software developer based in Indonesia</p>
+<p>✦ Mainly focused on game development</p>
+<p>✦ Interested in web, Android, AI, and local LLM development</p>
+<p>✦ I enjoy experimenting with new tools and technologies</p>
+<p>✦ I build projects based on curiosity, ideas, and personal goals</p>
+<p>✦ Games, games, games</p>
+</td>
+</tr>
 </table>
-
 </div>
 
 ---
@@ -130,67 +122,45 @@
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmadamrul&theme=github_dark"
-    width="95%"
-    alt="GitHub Profile Summary"
-  />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmadamrul&theme=github_dark" width="95%" alt="GitHub Profile Summary">
 </p>
 
 <table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmadamrul&theme=github_dark"
-        width="100%"
-        alt="Top Languages by Repository"
-      />
-    </td>
-
-    <td width="50%" align="center">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmadamrul&theme=github_dark"
-        width="100%"
-        alt="Top Languages by Commit"
-      />
-    </td>
-  </tr>
+<tr>
+<td width="50%" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmadamrul&theme=github_dark" width="100%" alt="Top Languages by Repository">
+</td>
+<td width="50%" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmadamrul&theme=github_dark" width="100%" alt="Top Languages by Commit">
+</td>
+</tr>
 </table>
 
-<br />
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmadamrul&theme=github_dark"
-    width="48%"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ahmadamrul&theme=github_dark&utcOffset=7"
-    width="48%"
-    alt="Productive Time"
-  />
-</p>
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmadamrul&theme=github_dark" width="100%" alt="GitHub Statistics">
+</td>
+<td width="50%" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ahmadamrul&theme=github_dark&utcOffset=7" width="100%" alt="Productive Time">
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/ahmadamrul">
-    <img
-      src="https://img.shields.io/badge/GitHub-20232A?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub"
-    />
-  </a>
+<a href="https://github.com/ahmadamrul">
+<img src="https://img.shields.io/badge/GitHub-20232A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
 </p>
-
----
 
 <p align="center">
   <strong>Building, experimenting, and learning along the way.</strong>
 </p>
 
 <p align="center">
-  Thanks.
+  Thanks for visiting 👋
 </p>
