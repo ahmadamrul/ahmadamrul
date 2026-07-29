@@ -12,22 +12,32 @@
   I build whatever captures my interest.
 </p>
 
----
+<hr>
 
-<img align="left" width="190" src="./assets/character.png" alt="Character" />
+<table>
+  <tr>
+    <td width="210" valign="middle">
+      <img
+        src="./profile.png"
+        width="190"
+        alt="Profile Character"
+      />
+    </td>
 
-## About Me
+    <td valign="middle">
+      <h2>About Me</h2>
 
-- ✦ Software developer based in Indonesia
-- ✦ Mainly focused on game development
-- ✦ Interested in web, Android, AI, and local LLM development
-- ✦ I enjoy experimenting with new tools and technologies
-- ✦ I build projects based on curiosity, ideas, and personal goals
-- ✦ Games, games, games
+      <p>✦ Software developer based in Indonesia</p>
+      <p>✦ Mainly focused on game development</p>
+      <p>✦ Interested in web, Android, AI, and local LLM development</p>
+      <p>✦ I enjoy experimenting with new tools and technologies</p>
+      <p>✦ I build projects based on curiosity, ideas, and personal goals</p>
+      <p>✦ Games, games, games</p>
+    </td>
+  </tr>
+</table>
 
-<br clear="left"/>
-
----
+<hr>
 
 ## 🛠️ What I Work With
 
@@ -83,7 +93,7 @@
   <img src="https://img.shields.io/badge/SQLite-20232A?style=for-the-badge&logo=sqlite&logoColor=003B57" />
 </p>
 
----
+<hr>
 
 ## 🚀 What I Build
 
@@ -97,16 +107,10 @@
 > I do not limit myself to one field.  
 > I work on whatever I want to create.
 
----
+<hr>
 
 ## 🎯 Main Focus
 
-```text
-Game Development
-Game Systems
-Combat Mechanics
-Character Controllers
-AI Experiments
-Web Applications
-Android Applications
-Local LLM Projects
+- 🎮 Game Development
+- 🤖 AI & Local LLM
+- 🌐
