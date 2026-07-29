@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Profile Banner">
+  <img src="https://raw.githubusercontent.com/ahmadamrul/ahmadamrul/main/assets/banner.png" width="100%" alt="Profile Banner">
 </p>
 
 <h1 align="center">Hi, I'm Amrul 👋</h1>
@@ -14,20 +14,28 @@
 
 ---
 
-<p align="center">
-  <img src="./assets/character.png" width="220" alt="Profile Character">
-</p>
+<table width="100%">
+  <tr>
+    <td width="32%" align="center" valign="middle">
+      <img
+        src="https://raw.githubusercontent.com/ahmadamrul/ahmadamrul/main/assets/character.png"
+        width="210"
+        alt="Profile Character"
+      >
+    </td>
 
-<h2 align="center">About Me</h2>
+    <td width="68%" valign="middle">
+      <h2>About Me</h2>
 
-<p align="center">
-  ✦ Software developer based in Indonesia <br>
-  ✦ Mainly focused on game development <br>
-  ✦ Interested in web, Android, AI, and local LLM development <br>
-  ✦ I enjoy experimenting with new tools and technologies <br>
-  ✦ I build projects based on curiosity, ideas, and personal goals <br>
-  ✦ Games, games, games
-</p>
+      <p>✦ Software developer based in Indonesia</p>
+      <p>✦ Mainly focused on game development</p>
+      <p>✦ Interested in web, Android, AI, and local LLM development</p>
+      <p>✦ I enjoy experimenting with new tools and technologies</p>
+      <p>✦ I build projects based on curiosity, ideas, and personal goals</p>
+      <p>✦ Games, games, games</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -35,7 +43,7 @@
 
 ### Programming Languages
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/C%23-20232A?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp">
   <img src="https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-20232A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
@@ -45,15 +53,16 @@
 
 ### Game Development
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Unity-20232A?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/Blender-20232A?style=for-the-badge&logo=blender&logoColor=F5792A" alt="Blender">
 </p>
 
 ### Web Development
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-20232A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
   <img src="https://img.shields.io/badge/Tailwind_CSS-20232A?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/Vite-20232A?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite">
   <img src="https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js">
@@ -61,7 +70,7 @@
 
 ### Android Development
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Android-20232A?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
   <img src="https://img.shields.io/badge/Kotlin-20232A?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
   <img src="https://img.shields.io/badge/Java-20232A?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
@@ -69,7 +78,7 @@
 
 ### AI & Local LLM
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Artificial_Intelligence-20232A?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence">
   <img src="https://img.shields.io/badge/Local_LLM-20232A?style=for-the-badge&logo=ollama&logoColor=white" alt="Local LLM">
   <img src="https://img.shields.io/badge/Python-20232A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
@@ -77,7 +86,8 @@
 
 ### Backend & Database
 
-<p align="center">
+<p>
+  <img src="https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js">
   <img src="https://img.shields.io/badge/PostgreSQL-20232A?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Supabase-20232A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase">
   <img src="https://img.shields.io/badge/SQLite-20232A?style=for-the-badge&logo=sqlite&logoColor=003B57" alt="SQLite">
@@ -87,31 +97,25 @@
 
 ## 🚀 What I Build
 
-<p align="center">
-  🎮 Games and gameplay experiences <br>
-  🌐 Web applications <br>
-  📱 Android applications <br>
-  🤖 AI and local LLM experiments <br>
-  🧰 Personal tools and utilities <br>
-  💡 Whatever seems interesting enough to build
-</p>
+- 🎮 Games and gameplay experiences
+- 🌐 Web applications
+- 📱 Android applications
+- 🤖 AI and local LLM experiments
+- 🧰 Personal tools and utilities
+- 💡 Whatever seems interesting enough to build
 
-<p align="center">
-  <i>I do not limit myself to one field.<br>
-  I work on whatever I want to create.</i>
-</p>
+> I do not limit myself to one field.  
+> I work on whatever I want to create.
 
 ---
 
 ## 🎯 Main Focus
 
-<p align="center">
-  🎮 Game Development <br>
-  🤖 AI & Local LLM <br>
-  🌐 Web Development <br>
-  📱 Android Development <br>
-  🧰 Personal Tools & Experiments
-</p>
+- 🎮 Game Development
+- 🤖 AI & Local LLM
+- 🌐 Web Development
+- 📱 Android Development
+- 🧰 Personal Tools & Experiments
 
 ---
 
@@ -121,19 +125,20 @@
   <img
     height="170"
     src="https://github-readme-stats.vercel.app/api?username=ahmadamrul&show_icons=true&theme=github_dark&hide_border=true"
-    alt="Amrul's GitHub Statistics"
+    alt="GitHub Statistics"
   >
+
   <img
     height="170"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadamrul&layout=compact&theme=github_dark&hide_border=true"
-    alt="Amrul's Most Used Languages"
+    alt="Most Used Languages"
   >
 </p>
 
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=ahmadamrul&theme=github-dark-blue&hide_border=true"
-    alt="Amrul's GitHub Streak"
+    alt="GitHub Streak"
   >
 </p>
 
