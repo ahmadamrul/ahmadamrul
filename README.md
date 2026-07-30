@@ -109,54 +109,6 @@
 
 ---
 
-## 🎯 Main Focus
-
-- 🎮 Game Development
-- 🤖 AI & Local LLM
-- 🌐 Web Development
-- 📱 Android Development
-- 🧰 Personal Tools & Experiments
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmadamrul&theme=github_dark" width="95%" alt="GitHub Profile Summary">
-</p>
-
-<table width="100%">
-<tr>
-<td width="50%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmadamrul&theme=github_dark" width="100%" alt="Top Languages by Repository">
-</td>
-<td width="50%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmadamrul&theme=github_dark" width="100%" alt="Top Languages by Commit">
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="50%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmadamrul&theme=github_dark" width="100%" alt="GitHub Statistics">
-</td>
-<td width="50%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ahmadamrul&theme=github_dark&utcOffset=7" width="100%" alt="Productive Time">
-</td>
-</tr>
-</table>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-<a href="https://github.com/ahmadamrul">
-<img src="https://img.shields.io/badge/GitHub-20232A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-</p>
-
 <p align="center">
   <strong>Building, experimenting, and learning along the way.</strong>
 </p>
