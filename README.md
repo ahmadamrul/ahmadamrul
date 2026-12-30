@@ -8,15 +8,14 @@
 
 </div>
 
-<img align="right" src="assets/character.png" width="180" alt="Profile Character" />
+<img align="right" src="assets/character.png" width="150" alt="Lelouch" />
 
 ## About Me
 
-- Mainly focused on **game development** (Unity)
-- Also into **web, Android, AI, and local LLMs**
-- Building **LYRA**, my own personal AI assistant
-- Running **PersonalFandomLibrary**, my personal fandom encyclopedia
-- Every project starts from curiosity
+- Game enthusiast — mainly focused on **game development** (Unity)
+- AI enthusiast — into **AI and local LLMs**
+- Web & Android enthusiast
+- Always experimenting with new tools and technologies
 
 ---
 
