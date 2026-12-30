@@ -10,7 +10,7 @@
 
 ## About Me
 
-<img align="right" src="assets/character.png" width="125" alt="Lelouch" />
+<img align="right" src="assets/character.png" width="120" alt="Lelouch" />
 
 - Game enthusiast — mainly focused on **game development** (Unity)
 - AI enthusiast — into **AI and local LLMs**
